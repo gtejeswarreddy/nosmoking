@@ -1,0 +1,84 @@
+.join-campaign-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f7fdfc;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.profile-banner {
+  background-color: #d0f0d0;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #2e7d32;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.join-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.join-form input,
+.join-form textarea {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.join-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.join-form button {
+  padding: 12px;
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.join-form button:hover {
+  background-color: #1b5e20;
+}
+
+.profile-card {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  border-left: 5px solid #2e7d32;
+  margin-top: 30px;
+}
+
+.profile-card h3 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.profile-card p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.error {
+  background-color: #ffd2d2;
+  color: #c62828;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  font-weight: bold;
+}
